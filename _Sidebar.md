@@ -14,7 +14,6 @@
 ### Extension wiki pages
 
 [Aspell](Aspell)<br/>
-[Breakpoints](Breakpoints)<br/>
 [Chrome Clipboard](Chrome-Clipboard)<br/>
 [Codefolding](Codefolding)<br/>
 [Comment Uncomment](Comment-Uncomment)<br/>
