@@ -1,5 +1,5 @@
-# This nbextension was removed from the `master` branch in [#597](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/pull/597)
-in favour of the newer Javascript-only [spellchecker nbextension](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/tree/master/src/jupyter_contrib_nbextensions/nbextensions/spellchecker).
+__This nbextension was removed from the `master` branch in [#597](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/pull/597)
+in favour of the newer Javascript-only [spellchecker nbextension](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/tree/master/src/jupyter_contrib_nbextensions/nbextensions/spellchecker).__
 
 There's also another Javascript-only spellchecker nbextension available as one of [@dsblank](https://github.com/dsblank)'s [Calysto/notebook-extensions](https://github.com/Calysto/notebook-extensions).
 
