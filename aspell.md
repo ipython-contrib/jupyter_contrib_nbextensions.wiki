@@ -1,13 +1,12 @@
-**There is a Javascript-only spellchecker available now from Doug Blank:**
+# This nbextension was removed from the `master` branch in [#597](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/pull/597)
+in favour of the newer Javascript-only [spellchecker nbextension](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/tree/master/src/jupyter_contrib_nbextensions/nbextensions/spellchecker).
 
-* [Demonstration](https://www.youtube.com/watch?v=Km3AtRynWFQ)
-* [Installation](http://calicoproject.org/ICalico#Installation_2)
-* [Installation Video](https://www.youtube.com/watch?v=o4xCp3b4oCw)
+There's also another Javascript-only spellchecker nbextension available as one of [@dsblank](https://github.com/dsblank)'s [Calysto/notebook-extensions](https://github.com/Calysto/notebook-extensions).
 
-It is recommended to use the above spellchecker instead of this aspell-based one.
+__It is recommended to use one of the above javascript-based spellcheckers instead of this aspell-based one, (see security concerns below).__
 
 
-Aspell-based spell checker
+~~Aspell-based spell checker~~
 --------------------------
 
 This IPython notebook extension allows spellchecking using aspell (http://aspell.net/).
@@ -72,4 +71,4 @@ Internals
 The communication between the computer running `ipy-aspell.py` and the IPython notebook extension `ipy-aspell.js` running in your browser is realized using websockets at port 8989.
 
 The notebook extensions sends each word to be spell checked using a JSON string `"text":word, "line": i, "start":start, "end":end, "id":cell.cell_id` and receives back antother JSON string `"text":curWord, "line": cur.line, "start":start, "end":end, "id":cell.cell_id`.
-If `curWord` is returned as `true` from aspell, then it is not a valid word in the dictionary and will be marked using CodeMirror`s `markText()`. The marking can be cleared either by typing on or by clicking on the trashcan toolbar symbol.
+If `curWord` is returned as `true` from aspell, then it is not a valid word in the dictionary and will be marked using CodeMirror's `markText()`. The marking can be cleared either by typing on or by clicking on the trashcan toolbar symbol.
