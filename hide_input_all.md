@@ -1,0 +1,1 @@
+IPython.load_extensions('usability/hide_input/main');
