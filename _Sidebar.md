@@ -10,7 +10,6 @@
 
 [Config Extension](Config-Extension)
 
-
 ### Extension wiki pages
 
 [Aspell](Aspell)<br/>
@@ -40,3 +39,7 @@
 [Search](Search)<br/>
 [Shift-Tab 3.x](Shift-Tab-3.x)<br/>
 [Skip Traceback](Skip-Traceback)<br/>
+
+### Contributing
+
+[Create a new Extension](Create-new-Extension)
