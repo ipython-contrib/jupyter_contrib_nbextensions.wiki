@@ -1,4 +1,4 @@
-The IPython/Jupyter notebook functionality (i.e. what you do with the Browser) can be extended using Javascript extensions. This repository contains a collection of such extensions. The maturity of the provided extensions may vary, please [create an issue](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/issues/new) if you encounter any problems.
+The IPython/Jupyter notebook functionality (i.e. what you do with the Browser) can be extended using Javascript extensions. This repository contains a collection of such extensions. The maturity of the provided extensions may vary, please [create an issue](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/issues/new)  if you encounter any problems (possibly with a _[tag]_ containing the extension name if applicable).
 
 Many extensions may work with other kernel languages than Python, however this
 has not been extensively tested, so your mileage may vary.
