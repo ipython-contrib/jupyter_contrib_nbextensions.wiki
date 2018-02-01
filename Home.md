@@ -16,7 +16,7 @@ Not all extensions are available for all versions.
 | IPython 1.x | not supported                                                                                  |
 | IPython 2.x | [checkout 2.x branch](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/tree/2.x) |
 | IPython 3.x | [checkout 3.x branch](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/tree/3.x) |
-| Jupyter 4.x | [checkout master branch](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/)      |
+| Jupyter 4.x, 5.x | [checkout master branch](https://github.com/ipython-contrib/jupyter_contrib_nbextensions/)      |
 
 Note: This is not related to the __Python__ version.
 
@@ -28,4 +28,4 @@ Installing and enabling notebook extensions works slightly differently depending
 Please see the correct homepage for your version:
 * [2.x](Home-2.x#1-installing-the-notebook-extension-repository)
 * [3.x](Home-3.x#1-installing-the-notebook-extension-repository)
-* [4.x (Jupyter)](Home-4.x-(Jupyter))
+* [4.x, 5.x (Jupyter)](Home-4.x-(Jupyter))
